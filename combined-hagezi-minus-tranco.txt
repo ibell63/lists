@@ -1,3 +1,3 @@
-package size exceeded the configured limit of 150 mb. try https://github.com/hagezi/dns-blocklists/tree/37522026.353.29390/domains/dga14.txt instead.
-package size exceeded the configured limit of 150 mb. try https://github.com/hagezi/dns-blocklists/tree/37522026.353.29390/domains/nrd7.txt instead.
-package size exceeded the configured limit of 150 mb. try https://github.com/hagezi/dns-blocklists/tree/37522026.353.29390/domains/tif.txt instead.
+package size exceeded the configured limit of 150 mb. try https://github.com/hagezi/dns-blocklists/tree/37522026.354.29322/domains/dga14.txt instead.
+package size exceeded the configured limit of 150 mb. try https://github.com/hagezi/dns-blocklists/tree/37522026.354.29322/domains/nrd7.txt instead.
+package size exceeded the configured limit of 150 mb. try https://github.com/hagezi/dns-blocklists/tree/37522026.354.29322/domains/tif.txt instead.
